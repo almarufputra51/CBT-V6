@@ -9242,17 +9242,25 @@
     }
 
   </script>
-  <div class="v60-theme-bar no-print" title="Ubah Mode Gelap/Terang & Warna Tema">
-    <button type="button" class="v60-dark-btn" onclick="toggleDarkMode()" title="Mode Gelap / Terang">
-      <i id="v60DarkIcon" class="fa-solid fa-moon"></i>
-    </button>
-    <span class="v60-theme-dot" data-theme="blue" style="background:#2563eb;" onclick="setThemeColor('blue')" title="Tema Biru"></span>
-    <span class="v60-theme-dot" data-theme="emerald" style="background:#059669;" onclick="setThemeColor('emerald')" title="Tema Hijau Emerald"></span>
-    <span class="v60-theme-dot" data-theme="purple" style="background:#7c3aed;" onclick="setThemeColor('purple')" title="Tema Ungu"></span>
-    <span class="v60-theme-dot" data-theme="rose" style="background:#e11d48;" onclick="setThemeColor('rose')" title="Tema Merah Rose"></span>
-    <span class="v60-theme-dot" data-theme="amber" style="background:#d97706;" onclick="setThemeColor('amber')" title="Tema Oranye Amber"></span>
-    <span class="v60-theme-dot" data-theme="teal" style="background:#0d9488;" onclick="setThemeColor('teal')" title="Tema Teal"></span>
+  <div id="v60ThemeBar" class="v60-theme-bar no-print" title="Ubah Mode Gelap/Terang & Warna Tema">
+  <button type="button" class="v60-toggle-btn" onclick="toggleThemeBar()" aria-expanded="false" aria-controls="v60ThemeOptions" title="Buka Pilihan Tema">
+    <i id="v60ToggleIcon" class="fa-solid fa-palette"></i>
+  </button>
+
+  <div id="v60ThemeOptions" class="v60-theme-options">
+    <div class="v60-theme-options-inner">
+      <button type="button" class="v60-dark-btn" onclick="toggleDarkMode()" title="Mode Gelap / Terang">
+        <i id="v60DarkIcon" class="fa-solid fa-moon"></i>
+      </button>
+      <span class="v60-theme-dot" data-theme="blue" style="background:#2563eb;" onclick="setThemeColor('blue')" title="Tema Biru"></span>
+      <span class="v60-theme-dot" data-theme="emerald" style="background:#059669;" onclick="setThemeColor('emerald')" title="Tema Hijau Emerald"></span>
+      <span class="v60-theme-dot" data-theme="purple" style="background:#7c3aed;" onclick="setThemeColor('purple')" title="Tema Ungu"></span>
+      <span class="v60-theme-dot" data-theme="rose" style="background:#e11d48;" onclick="setThemeColor('rose')" title="Tema Merah Rose"></span>
+      <span class="v60-theme-dot" data-theme="amber" style="background:#d97706;" onclick="setThemeColor('amber')" title="Tema Oranye Amber"></span>
+      <span class="v60-theme-dot" data-theme="teal" style="background:#0d9488;" onclick="setThemeColor('teal')" title="Tema Teal"></span>
+    </div>
   </div>
+</div>
 <script>
   // 1. Registrasi Service Worker
   if (
